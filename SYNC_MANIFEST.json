@@ -1,0 +1,80 @@
+{
+  "slug": "plugin-romance-affection",
+  "packageName": "@phantasy/plugin-romance-affection",
+  "displayName": "Romance Affection",
+  "description": "Romance-affection state and event plugin for Phantasy companions.",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "category": "relationships",
+  "tags": [
+    "romance",
+    "affection",
+    "relationship",
+    "companion"
+  ],
+  "permissions": [
+    "internet"
+  ],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-romance-affection",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "source-extract",
+  "phase": "source-extracted",
+  "repoExists": true,
+  "npmPublished": false,
+  "sourceExtract": {
+    "sourcePath": "src/plugins/romance-affection-plugin.ts",
+    "replacements": [
+      {
+        "from": "import {\n  BasePlugin,\n  PluginContext,\n  PluginResponse,\n  PluginConfig,\n} from \"@/plugins/base-plugin\";",
+        "to": "import {\n  BasePlugin,\n  PluginContext,\n  PluginResponse,\n  PluginConfig,\n} from \"@phantasy/agent/plugins\";"
+      },
+      {
+        "from": "import { logger } from \"@/logger\";",
+        "to": "const logger = { info: (..._args: unknown[]) => undefined, warn: (..._args: unknown[]) => undefined, error: (..._args: unknown[]) => undefined };"
+      }
+    ]
+  },
+  "phantasy": {
+    "displayName": "Romance Affection",
+    "category": "relationships",
+    "tags": [
+      "romance",
+      "affection",
+      "relationship",
+      "companion"
+    ],
+    "workspace": "character",
+    "extensionKind": "behavior",
+    "permissions": [
+      "internet"
+    ],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "romance-affection",
+      "label": "Romance Affection",
+      "section": "character",
+      "workspace": "character",
+      "kind": "generic",
+      "keywords": [
+        "romance",
+        "affection",
+        "relationship",
+        "companion"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-15T16:12:26.895Z"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-romance-affection",
+  "version": "2.0.0",
+  "description": "Romance-affection state and event plugin for Phantasy companions.",
+  "displayName": "Romance Affection",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "adminSurface": {
+    "tabId": "romance-affection",
+    "label": "Romance Affection",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "romance",
+      "affection",
+      "relationship",
+      "companion"
+    ]
+  }
+}
