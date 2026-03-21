@@ -1,6 +1,6 @@
 {
   "name": "@phantasy/plugin-romance-affection",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": false,
   "description": "Romance-affection state and event plugin for Phantasy companions.",
   "license": "MIT",
@@ -41,7 +41,7 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "@phantasy/agent": "^2.0.0"
+    "@phantasy/agent": "^2.0.1"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
@@ -62,6 +62,7 @@
     "permissions": [
       "internet"
     ],
+    "pluginDependencies": [],
     "platforms": [
       "node"
     ],

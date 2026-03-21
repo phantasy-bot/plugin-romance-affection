@@ -9,7 +9,8 @@
 
 ## Reporting a Vulnerability
 
-We take the security of Phantasy Agent seriously. If you believe you have found a security vulnerability, please report it to us responsibly.
+We take the security of Phantasy seriously. If you believe you have found a
+security vulnerability, please report it to us responsibly.
 
 ### Please do NOT:
 - Open a public issue on GitHub
@@ -18,6 +19,8 @@ We take the security of Phantasy Agent seriously. If you believe you have found 
 
 ### Please DO:
 - Email your findings to **security@phantasy.bot**
+- Include the exact version, git tag, or commit if known
+- Include whether the issue affects the default localhost quickstart, a shared deployment, or both
 - Include detailed steps to reproduce the vulnerability
 - Include the impact of the vulnerability
 - Include any potential fixes if you have them
@@ -42,7 +45,7 @@ We consider security research conducted consistent with this policy to be author
 
 ## Security Best Practices
 
-When using Phantasy Agent:
+When using Phantasy:
 
 1. **Environment Variables**
    - Never commit `.env` files to version control
@@ -53,6 +56,10 @@ When using Phantasy Agent:
    - Always enable authentication in production
    - Use strong passwords (we recommend using the password hash generator)
    - Enable rate limiting to prevent brute force attacks
+   - Treat admin access as operator-level host access when developer tools are enabled
+   - Keep `developer-tools` disabled unless every admin user is trusted with local file and terminal access
+   - Shared/public `developer-tools` exposure should require `PHANTASY_ALLOW_SHARED_DEVELOPER_TOOLS=true` in addition to the normal advanced-module opt-in
+   - Treat `Developer`, `Workbench`, and `Test` as operator-only surfaces, not shared tenant UI
 
 3. **Database**
    - Use SSL/TLS connections in production
@@ -71,7 +78,7 @@ When using Phantasy Agent:
 
 ## Security Features
 
-Phantasy Agent includes several security features:
+Phantasy includes several security features:
 
 - JWT-based authentication
 - OAuth provider support (GitHub, GitLab)
@@ -81,8 +88,9 @@ Phantasy Agent includes several security features:
 - Input validation and sanitization
 - CORS configuration and per-integration origin checks
 - Security headers on all responses
+- Audit trail coverage for host-side workbench command execution
 
 ## Contact
 
 - **Security issues**: security@phantasy.bot
-- **General questions**: Open an issue on [GitHub](https://github.com/phantasy-bot/agent/issues)
+- **General questions**: Open an issue on [GitHub](https://github.com/phantasy-bot/companion/issues)
