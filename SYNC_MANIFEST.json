@@ -15,6 +15,7 @@
   "permissions": [
     "internet"
   ],
+  "dependencies": [],
   "visibility": "public",
   "repoUrl": "https://github.com/phantasy-bot/plugin-romance-affection",
   "sourceOfTruth": "standalone-repo",
@@ -49,6 +50,7 @@
     "permissions": [
       "internet"
     ],
+    "pluginDependencies": [],
     "platforms": [
       "node"
     ],
@@ -76,5 +78,5 @@
       }
     }
   },
-  "exportedAt": "2026-03-15T16:12:26.895Z"
+  "exportedAt": "2026-03-22T00:40:18.958Z"
 }
